@@ -1,16 +1,18 @@
 Justin Morgan 
 PHP Developer and Dev Ops Engineer 
 Jacksonville, FL 32210 
-Justin@justinsmorgan.com  
+[justin@justinsmorgan.com](mailto:justin@justinsmorgan.com)  
 904-419-3195 
 
 Summary 
 
 Sr. PHP Developer, Web Developer, Linux Full-Stack PHP Programmer, Remote Team Lead, Lead Engineer for 8 years
+
 DevOps Engineer, Sr. Systems Engineer, Sr. Network Engineer, Sysadmin, Network Admin, and Technology Consultant for 10 years
+
 Remote position preferred  
 Authorized to work in the US for any employer
-Code samples at https://www.github.com/justinsmorganHHC 
+Code samples at https://www.github.com/justinsmorganHHC/Code-Samples
 
 Work History
 
@@ -39,8 +41,8 @@ Expert with Messaging Systems Email, Exchange, PMTA, SES, SQS, SNS
 Experience with Continuous CI/CIT/CID integration, testing, Rundeck
 
 Example Projects: 
-http://0-0x.com 
-http://webtextmail.com
+(http://0-0x.com) 
+(http://webtextmail.com)
 
 
 Lead Engineer DevOps 
@@ -76,7 +78,7 @@ Directed a department of 9, 4 Backend Developers, 3 Front End and 2 Graphics Des
  
 Maintain Existing Code Base and Developed new features. 
 Rackspace production servers, maintain custom PHP code base for websites and move code to CMS. 
-Code igniter Framework. PHP Programmer writing MLM Sales website back end and frontend code. 
+Code igniter Framework. PHP Programmer writing MLM Sales website backend and frontend code. 
 Expert knowledge of PHP and other programming languages. 
 Expert with MySQL database design and optimization 
 Advanced experience with jQuery and similar technologies. 
@@ -88,16 +90,16 @@ Full Stack PHP Developer
 Ocenture LLC. 
 Jacksonville, FL August 2009 to July 2014
 
-Software Company on Inc 500 List as 1st fastest in growth for Florida Ocenture develops subscription-based products and services for third party marketing organizations in the affinity marketing and the direct selling industry. Ocenture offers products in 5 vertical market segments (technology, identity theft, travel, roadside assistance insurance). Responsible for all internal, development, and production resources. 10+ servers at Rackspace, 13+ at Amazon, 10+ local Windows, 5+ Linux RHEL and Centos. User, Developer and 24-7 uptime responsibilities for 100+ production websites. 
+Software Company on Inc 500 List as 1st fastest in growth for Florida Ocenture develops subscription-based products and services for third party marketing organizations in the affinity marketing and the direct selling industry. Ocenture offers products in 5 vertical market segments (technology, identity theft, travel, roadside assistance insurance). Responsible for all internal, development, and production resources. 10+ servers at Rackspace, 13+ at Amazon, 10+ local Windows, 5+ Linux RHEL, and Centos. Developer and 24-7 uptime responsibilities for 100+ production websites. 
  
 PHP Developer coding with Eclipse for PHP, Code Igniter, Expression Engine 2.x Maria DB(MySQL). Full LAMP stack development
-Coded Perl and PHP scripts for backups, websites and workstations 
+Coded Perl and PHP scripts for backups, websites, and workstations 
 Coded WordPress based website www.ocenture.com 
 Maintained an up-to-date and optimized LAMP environment.
 Worked with Dev team to deploy and maintain a web-based solution 
 Administered security for all internal and outsourced networks
 Managed an internal server environment that hosts Development, QA, IT Ticketing, Network Attached Storage, in both Linux and Windows 
-Managed Rackspace and Amazon AMI Remote Servers Wrote, revised, and verified Network and Configuration documentation 
+Managed Rackspace and Amazon AMI Remote Servers Wrote, revised and verified Network and Configuration documentation 
 Participated in a Change Management targeting zero-defect results 
 Supported and maintained all hardware in both Windows and Linux configurations, Asterisk-based VOIP phone system and server. 
 
@@ -111,33 +113,33 @@ Sr. DevOps Engineer
 Beaver Street Fisheries Inc. 
 Jacksonville, FL December 2006 to August 2009 
 
-Implemented a full multi-year migration to new systems for all windows servers, including Domain Controllers.
+Implemented a full multi-year migration to new systems for all Windows servers, including Domain Controllers.
 Custom NCR UNIX Warehouse Management System.
 Barracuda Spam Firewall Implemented resulting in 90% spam reduction.
-Fat Pipe T1 aggregator for increased bandwidth, DNS Management, Website server setup and maintenance.
+Fat Pipe T1 aggregator for increased bandwidth, DNS Management, Website server setup, and maintenance.
 Core member designing, supervising and enacting the H Chassis Blade center implementation and management of VMWare ESX, virtualization of Dell Servers.
 Implemented Layer 3 Switching with Cisco 4948 Switches, optimization of Cisco Router and Dell Switching environment from 100 to Full Gigabit.
 
 
 Technology Consultant 
-http://0-0x.com
+(http://0-0x.com)
 Jacksonville, FL August 2002 to December 2006
 
-AMAZON EC2, Amazon CloudFront, CloudFormation, S3, Amazon RDS, Amazon ELB, Amazon Auto Scaling, Amazon VPC, Route53, Amazon ECS, Beanstalk, Lambda, AWS Code Deploy. 
+Amazon EC2, Amazon CloudFront, CloudFormation, S3, Amazon RDS, Amazon ELB, Amazon Auto Scaling, Amazon VPC, Route53, Amazon ECS, Beanstalk, Lambda, AWS Code Deploy. 
 Building WordPress hosting environments highly available and scalable in AWS/DigitalOcean/Google Cloud/Azure.
 
-Mobile apps / SaaS apps / WordPress / AWS / LAMP / Cpanel / Laravel. Helped dozens of clients migrate their web sites and applications towards Amazon AWS, Google Cloud Platform and Digital Ocean. 
+Mobile apps / SaaS apps / WordPress / AWS / LAMP / Cpanel / Laravel. Helped dozens of clients migrate their websites and applications towards Amazon AWS, Google Cloud Platform, and Digital Ocean. 
 Technologies used: Nginx, CDN, Amazon VPC, Google Page Speed, Amazon Auto Scaling, Maria DB replication and more.
 
 Vulnerability Assessments, Hardening servers, security audits, Penetration testing, Virus/Malware/Threats/Vulnerabilities countermeasures, web security, fail2ban, Tripwire-AIDE-OSSEC, security, evasive, Denial of Services (DDOS) countermeasures, Firewalls
 
 Passionate to Automate Infrastructure as Code. Tools to perform my pipelines: Terraform / Docker, AWS ECS, Ansible, Chef, AWS CloudFormation, AWS Vagrant. 
-For Continuous Integration and Delivery: Jenkins, CircleCI, TravisCI, AWS Code Deploy, AWS Code Commit, AWS ECS and Web hooks.
+For Continuous Integration and Delivery: Jenkins, CircleCI, TravisCI, AWS Code Deploy, AWS Code Commit, AWS ECS and Webhooks.
 
-https://linkedin.com/in/justinsmorgan
+(https://linkedin.com/in/justinsmorgan)
 
 Make an online calendar appointment:
-https://calendly.com/justinsmorgan
+(https://calendly.com/justinsmorgan)
 
 
 Education 
