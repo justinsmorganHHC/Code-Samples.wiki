@@ -1,10 +1,10 @@
-Justin Morgan 
-PHP Developer and Dev Ops Engineer 
-Jacksonville, FL 32210 
-[justin@justinsmorgan.com](mailto:justin@justinsmorgan.com)  
-904-419-3195 
+Justin Morgan   
+PHP Developer and Dev Ops Engineer   
+Jacksonville, FL 32210   
+[justin@justinsmorgan.com](mailto:justin@justinsmorgan.com)   
+904-419-3195   
 
-Summary 
+# Summary 
 
 Sr. PHP Developer, Web Developer, Linux Full-Stack PHP Programmer, Remote Team Lead, Lead Engineer for 8 years
 
@@ -14,7 +14,7 @@ Remote position preferred 
 Authorized to work in the US for any employer
 Code samples at https://www.github.com/justinsmorganHHC/Code-Samples
 
-Work History
+# Work History
 
 ###  PHP Developer and DevOps Engineer
 justinsmorgan.com - Remote, FL Aug 2009 to Present
@@ -141,7 +141,7 @@ Make an online calendar appointment:
 (https://calendly.com/justinsmorgan)
 
 
-### Education 
+# Education 
 BS in Computer Information Sciences 
 Charter University - Jacksonville, FL 
 June 1994 to November 2002 
