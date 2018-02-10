@@ -16,7 +16,7 @@ Code samples at https://www.github.com/justinsmorganHHC/Code-Samples
 
 Work History
 
-PHP Developer and DevOps Engineer
+###  PHP Developer and DevOps Engineer
 justinsmorgan.com - Remote, FL Aug 2009 to Present
 
 Programming developer solutions leveraging Docker, Vagrant, AWS EC2
@@ -45,7 +45,7 @@ Example Projects:
 (http://webtextmail.com)
 
 
-Lead Engineer DevOps 
+### Lead Engineer DevOps 
 Digital Media Solutions Group
 Remote, FL March 2016 to November 2017
  
@@ -70,7 +70,7 @@ Ability to critically think and understand projects from business, customer and 
 
 Programming with  Full LAMP stack development with Linux, Apache, MySQL, and PHP 5.3.3 with Symfony 2, Ansible, JavaScript, Ajax, Angular.js, GitHub, Java, HTML5, JavaScript, jQuery, node.js, CSS3, Sass, SQL, Linux, Windows, IIS, NGINX/ Tomcat, worked with PHPStorm IDE and Sublime Text Editor. 
 
-Senior PHP Developer 
+### Senior PHP Developer 
 Healthy Home Company Inc. 
 Jacksonville, FL July 2014 to March 2016
 
@@ -86,13 +86,12 @@ Familiarity with revision control software 
 
 Programming with Expression Engine 2.x Maria DB(MySQL). Full LAMP stack development with Linux, Apache, MySQL, and PHP with Laravel, JavaScript, Ajax, Angular.js, GitHub, Bitbucket, Java, HTML5, JavaScript, jQuery, node.js, CSS3, Sass, SQL, Unix, Linux, Windows, IIS, Apache/Tomcat, worked with PHPStorm IDE and Sublime Text Editor. 
 
-Full Stack PHP Developer 
+### Full Stack PHP Developer 
 Ocenture LLC. 
 Jacksonville, FL August 2009 to July 2014
 
 Software Company on Inc 500 List as 1st fastest in growth for Florida Ocenture develops subscription-based products and services for third party marketing organizations in the affinity marketing and the direct selling industry. Ocenture offers products in 5 vertical market segments (technology, identity theft, travel, roadside assistance insurance). Responsible for all internal, development, and production resources. 10+ servers at Rackspace, 13+ at Amazon, 10+ local Windows, 5+ Linux RHEL, and Centos. Developer and 24-7 uptime responsibilities for 100+ production websites. 
  
-PHP Developer coding with Eclipse for PHP, Code Igniter, Expression Engine 2.x Maria DB(MySQL). Full LAMP stack development
 Coded Perl and PHP scripts for backups, websites, and workstations 
 Coded WordPress based website www.ocenture.com 
 Maintained an up-to-date and optimized LAMP environment.
@@ -109,7 +108,7 @@ Full LAMP stack development with Linux, Apache, MySQL
 HTML, Flash, SOAP, CSS, AJAX, JavaScript, PHP, XML, XSL, Apache, MySQL, Oracle, Access and OOAD (OOP) 
 
 
-Sr. DevOps Engineer 
+### Sr. DevOps Engineer 
 Beaver Street Fisheries Inc. 
 Jacksonville, FL December 2006 to August 2009 
 
@@ -121,7 +120,7 @@ Core member designing, supervising and enacting the H Chassis Blade center imple
 Implemented Layer 3 Switching with Cisco 4948 Switches, optimization of Cisco Router and Dell Switching environment from 100 to Full Gigabit.
 
 
-Technology Consultant 
+### Technology Consultant 
 (http://0-0x.com)
 Jacksonville, FL August 2002 to December 2006
 
@@ -142,7 +141,7 @@ Make an online calendar appointment:
 (https://calendly.com/justinsmorgan)
 
 
-Education 
+### Education 
 BS in Computer Information Sciences 
 Charter University - Jacksonville, FL 
 June 1994 to November 2002 
